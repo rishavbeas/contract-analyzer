@@ -20,7 +20,7 @@ const Footer = () => {
           </div>
 
           <div className="text-sm text-muted-foreground">
-            © 2026 LegalAI Technology Inc. All rights reserved.
+            © {new Date().getFullYear()} LegalAI Technology Inc. All rights reserved.
           </div>
         </div>
       </div>
